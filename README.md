@@ -1,14 +1,20 @@
-# Suren Mohammed — Personal Site
+# Suren Mohammed — Personal Site (Impressive Single Page)
 
-This is a simple static website (HTML/CSS/JS). You can host it for free on GitHub Pages or Cloudflare Pages.
+A modern, fast, single-page site using only HTML/CSS/JS. Ready for free hosting on GitHub Pages.
 
-## Local editing
-Open `index.html` in your browser. Edit files in a code editor (VS Code, etc.).
+## Quick Start (GitHub web UI)
+1. Create a new public repo (e.g., `surenmohammed-site`).
+2. Upload all files from this folder (keep the structure).
+3. Go to **Settings → Pages** → Source: "Deploy from a branch", Branch: `main`, Folder: `/ (root)`.
+4. Wait ~1 minute, then open the URL GitHub shows.
 
-## Deploying on GitHub Pages
-1. Create a new repo on GitHub (e.g., `surenmohammed-site`).
-2. Upload these files (or push via Git).
-3. In **Settings → Pages**, set **Source** to "Deploy from a branch" and pick the `main` branch and `/root` folder.
-4. Your site will be available at `https://<username>.github.io/surenmohammed-site/` (or configure a custom domain).
+## Custom Domain (optional)
+- Buy `surenmohammed.com`.
+- In this repo, go to **Settings → Pages → Custom domain**, enter `surenmohammed.com`.
+- Add the DNS records GitHub suggests at your registrar. Commit the generated `CNAME` file if GitHub provides it.
+- Keep `.nojekyll` included.
 
-> If you use a custom domain at the root (apex), add a file named `.nojekyll` in the repo to bypass Jekyll and make sure GitHub serves everything as-is.
+## Edit
+- Change text in `index.html` (About/Research/Publications/Teaching/Data/Contact).
+- Replace `cv/Suren_Mohammed_CV.pdf` with your real CV.
+- Tweak styles in `assets/style.css`.
